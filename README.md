@@ -1,9 +1,9 @@
 ![Banner azul-marinho de Bryan Moreira](https://github.com/user-attachments/assets/365b9f69-15ed-401e-899c-822254ae7eef)
 
-# Bryan Moreira
+## Desenvolvimento web e tecnologia aplicada
 
-**Tecnologia aplicada a negócios · Desenvolvimento web**
+Uso este espaço para reunir meus projetos de desenvolvimento web. Em projetos próprios, crio páginas e protótipos de sites para praticar a estrutura das páginas, testar layouts e organizar informações com clareza.
 
-Tenho experiência prática com computadores e sistemas de informática. Em projetos próprios, pratico desenvolvimento web criando páginas e protótipos de sites. Também me interesso por como a inteligência artificial pode facilitar rotinas de trabalho.
+Também me interesso por aplicações de inteligência artificial que ajudem a organizar informações e simplificar tarefas de escritório.
 
-[Meu perfil no LinkedIn](https://www.linkedin.com/in/bryan-moreira-aa07ba449/)
+[LinkedIn](https://www.linkedin.com/in/bryan-moreira-aa07ba449/)
