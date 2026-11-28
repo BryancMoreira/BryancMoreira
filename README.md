@@ -6,4 +6,12 @@ Uso este espaço para reunir meus projetos de desenvolvimento web. Em projetos p
 
 Também me interesso por aplicações de inteligência artificial que ajudem a organizar informações e simplificar tarefas de escritório.
 
+## Navegação
+
+| Seção | Conteúdo |
+| --- | --- |
+| [Projetos](./projetos/README.md) | Código e protótipos de desenvolvimento web |
+| [Portfólio](./portfolio/README.md) | Seleção de projetos e demonstrações |
+| [Trabalhos](./trabalhos/README.md) | Exercícios, estudos e trabalhos práticos |
+
 [LinkedIn](https://www.linkedin.com/in/bryan-moreira-aa07ba449/)
