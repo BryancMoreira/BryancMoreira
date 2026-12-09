@@ -1,4 +1,4 @@
-![Banner azul-marinho de Bryan Moreira](https://github.com/user-attachments/assets/365b9f69-15ed-401e-899c-822254ae7eef)
+![Banner verde de Bryan Moreira](./banner.webp)
 
 ## Desenvolvimento web e tecnologia aplicada
 
