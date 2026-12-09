@@ -15,3 +15,5 @@ Também me interesso por aplicações de inteligência artificial que ajudem a o
 | [Trabalhos](./trabalhos/README.md) | Exercícios, estudos e trabalhos práticos |
 
 [LinkedIn](https://www.linkedin.com/in/bryan-moreira-aa07ba449/)
+
+[Outros perfis e redes sociais](https://bryancmoreira.github.io)
